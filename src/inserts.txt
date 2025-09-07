@@ -1,0 +1,35 @@
+insert into musician(musician_name) values ('Шуфутинский');
+insert into musician(musician_name) values ('Агутин');
+insert into musician(musician_name) values ('Лепс');
+insert into musician(musician_name) values ('Басков');
+insert into musician(musician_name) values ('Ариэль');
+
+insert into album(album_name, album_genre, musician) values ('Альбом1', 'Жанр1', 1);
+insert into album(album_name, album_genre, musician) values ('Альбом2', 'Жанр2', 2);
+insert into album(album_name, album_genre, musician) values ('Альбом3', 'Жанр3', 3);
+insert into album(album_name, album_genre, musician) values ('Альбом4', 'Жанр4', 4);
+insert into album(album_name, album_genre, musician) values ('Альбом5', 'Жанр5', 5);
+insert into album(album_name, album_genre, musician) values ('Груз 200', 'Поп', 5);
+
+insert into composition(composition_name, composition_range, album) VALUES ('В краю магнолий', 306, 6);
+insert into composition(composition_name, composition_range, album) VALUES ('Хвойная мгла', 155, 2);
+insert into composition(composition_name, composition_range, album) VALUES ('Весенний лес', 130, 1);
+insert into composition(composition_name, composition_range, album) VALUES ('О наболевшем', 405, 3);
+insert into composition(composition_name, composition_range, album) VALUES ('Бобр', 306, 4);
+insert into composition(composition_name, composition_range, album) VALUES ('The Usual', 306, 5);
+insert into composition(composition_name, composition_range, album) VALUES ('Roots', 306, 3);
+insert into composition(composition_name, composition_range, album) VALUES ('Штиль', 303, 3);
+insert into composition(composition_name, composition_range, album) VALUES ('Somebody use to know', 277, 1);
+insert into composition(composition_name, composition_range, album) VALUES ('Je veux', 219, 4);
+insert into composition(composition_name, composition_range, album) VALUES ('Не перебивай', 182, 2);
+insert into composition(composition_name, composition_range, album) VALUES ('Underworld', 176, 2);
+insert into composition(composition_name, composition_range, album) VALUES ('Тихий огонек', 306, 4);
+insert into composition(composition_name, composition_range, album) VALUES ('Свечка', 306, 2);
+insert into composition(composition_name, composition_range, album) VALUES ('I Need a Dollar', 306, 6);
+insert into composition(composition_name, composition_range, album) VALUES ('Подземелья и драконы', 306, 6);
+insert into composition(composition_name, composition_range, album) VALUES ('Кухни', 306, 1);
+insert into composition(composition_name, composition_range, album) VALUES ('Чувства', 306, 3);
+insert into composition(composition_name, composition_range, album) VALUES ('Ода идущему на смерть', 306, 2);
+insert into composition(composition_name, composition_range, album) VALUES ('Take Me To Church', 306, 5);
+insert into composition(composition_name, composition_range, album) VALUES ('Кисточка II', 306, 4);
+insert into composition(composition_name, composition_range, album) VALUES ('Кукла колдуна', 306, 6);

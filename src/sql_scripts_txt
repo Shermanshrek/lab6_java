@@ -1,0 +1,24 @@
+create DATABASE music_store;
+
+create table musician
+(
+    musician_id serial primary key,
+    musician_name varchar(255) unique
+);
+
+create table album
+(
+    album_id serial primary key,
+    album_name  varchar(255),
+    album_genre varchar(255),
+    musician integer references musician(musician_id),
+    unique(album_name, album_genre)
+);
+
+create table composition
+(
+    composition_id serial primary key,
+    composition_name varchar(255) unique ,
+    composition_range integer,
+    album integer references album(album_id)
+);
